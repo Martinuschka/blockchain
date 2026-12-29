@@ -1,15 +1,24 @@
 # blockchain
 
-REST-API and simple website to understand blockchain technology
+This project provides a REST API and a simple website for understanding blockchain technology.
 
-functionality includes /valid, /get_chain and /mine_block
+## Functionality
 
-access website at localhost:5000
+- The `/valid` endpoint checks whether the blockchain is valid.
+- The `/get_chain` endpoint returns the complete blockchain.
+- The `/mine_block` endpoint mines a new block and adds it to the blockchain.
 
-## docker
+The website is available at `localhost:5000`.
 
-make sure to serve app at host 0.0.0.0
+## Docker
 
+The application must serve on host `0.0.0.0`.
+
+```bash
 sudo docker build -t blockchain-image .
-
 sudo docker run -d --name=blockchain-api -p 5000:5000 blockchain-image
+```
+
+## Screenshots
+
+![Application screenshot placeholder](./screenshots/placeholder.png)
